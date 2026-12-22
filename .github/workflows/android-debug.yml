@@ -37,9 +37,9 @@ jobs:
         with:
           gradle-version: '8.9'
 
-      - name: Extract v8 project
+      - name: Extract v9 project
         run: |
-          unzip -q '.github/workflows/AnimePromptStudio-source-v8.zip' -d extracted
+          unzip -q '.github/workflows/AnimePromptStudio-source-v9.zip' -d extracted
           cp -R extracted/AnimePromptStudio/. .
       - name: Fix JNI batch variable declaration
         run: |
